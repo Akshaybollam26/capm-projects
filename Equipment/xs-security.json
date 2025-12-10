@@ -1,0 +1,21 @@
+{
+  "xsappname": "cap-app-xsuaa",
+  "tenant-mode": "dedicated",
+  "description": "XSUAA configuration for CAP app",
+  "scopes": [
+    {
+      "name": "$XSAPPNAME.User",
+      "description": "Default user access"
+    }
+  ],
+  "role-templates": [
+    {
+      "name": "User",
+      "description": "Default CAP user role",
+      "scope-references": [
+        "$XSAPPNAME.User"
+      ]
+    }
+  ],
+  "attributes": []
+}

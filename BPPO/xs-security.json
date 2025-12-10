@@ -1,0 +1,18 @@
+{
+  "xsappname": "cap-books-xsuaa",
+  "tenant-mode": "dedicated",
+  "description": "Security configuration for CAP Books app",
+  "scopes": [
+    {
+      "name": "$XSAPPNAME.User",
+      "description": "Default user access"
+    }
+  ],
+"role-templates": [
+  {
+    "name": "User",
+    "description": "Default user role for CAP Books app",
+    "scope-references": ["$XSAPPNAME.User"]
+  }
+]
+}

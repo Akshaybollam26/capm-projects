@@ -1,0 +1,2 @@
+ID,name,email,phone,country_code,currency_code,language_code,Timezone_code,createdAt,createdBy,modifiedAt,modifiedBy,validFrom,validTo
+6911641,name-6911641,email-6911641,41,226,893,uages-27345384,Timezones-2218570,2025-11-06T05:54:14.975Z,alice,2025-11-06T05:54:14.975Z,alice,2010-11-11T00:00:00.000Z,2020-06-23T00:00:00.000Z

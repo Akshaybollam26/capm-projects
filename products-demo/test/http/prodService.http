@@ -1,0 +1,87 @@
+@server=http://localhost:4004
+@username=alice
+@password=
+
+
+### Products
+# @name Products_GET
+GET {{server}}/odata/v4/prod/Products
+Authorization: Basic {{username}}:{{password}}
+
+
+### Products
+# @name Products_POST
+POST {{server}}/odata/v4/prod/Products
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": 11394461,
+  "Name": "Name-11394461",
+  "price": 1225443.29,
+  "qty": 45
+}
+
+
+### Products
+# @name Products_PATCH
+PATCH {{server}}/odata/v4/prod/Products/11394461
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": 11394461,
+  "Name": "Name-11394461",
+  "price": 1225443.29,
+  "qty": 45
+}
+
+
+### Products
+# @name Products_DELETE
+DELETE {{server}}/odata/v4/prod/Products/11394461
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### Orders
+# @name Orders_GET
+GET {{server}}/odata/v4/prod/Orders
+Authorization: Basic {{username}}:{{password}}
+
+
+### Orders
+# @name Orders_POST
+POST {{server}}/odata/v4/prod/Orders
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "orderId": 30220571,
+  "orderDate": "2017-10-21",
+  "productId": 42,
+  "Quantity": 36,
+  "amount": 19.31
+}
+
+
+### Orders
+# @name Orders_PATCH
+PATCH {{server}}/odata/v4/prod/Orders/30220571
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "orderId": 30220571,
+  "orderDate": "2017-10-21",
+  "productId": 42,
+  "Quantity": 36,
+  "amount": 19.31
+}
+
+
+### Orders
+# @name Orders_DELETE
+DELETE {{server}}/odata/v4/prod/Orders/30220571
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}

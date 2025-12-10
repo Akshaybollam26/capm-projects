@@ -1,0 +1,46 @@
+@server=http://localhost:4004
+@username=alice
+@password=
+
+
+### Orders
+# @name Orders_GET
+GET {{server}}/odata/v4/ord/Orders
+Authorization: Basic {{username}}:{{password}}
+
+
+### Orders
+# @name Orders_POST
+POST {{server}}/odata/v4/ord/Orders
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "orderId": 8220378,
+  "orderDate": "2007-12-31",
+  "productId": 90,
+  "Quantity": 6,
+  "amount": 18.25
+}
+
+
+### Orders
+# @name Orders_PATCH
+PATCH {{server}}/odata/v4/ord/Orders/8220378
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "orderId": 8220378,
+  "orderDate": "2007-12-31",
+  "productId": 90,
+  "Quantity": 6,
+  "amount": 18.25
+}
+
+
+### Orders
+# @name Orders_DELETE
+DELETE {{server}}/odata/v4/ord/Orders/8220378
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}

@@ -1,0 +1,44 @@
+@server=http://localhost:4004
+@username=alice
+@password=
+
+
+### Students
+# @name Students_GET
+GET {{server}}/odata/v4/events/Students
+Authorization: Basic {{username}}:{{password}}
+
+
+### Students
+# @name Students_POST
+POST {{server}}/odata/v4/events/Students
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "StudentID": 6157708,
+  "Name": "A",
+  "Course": "A",
+  "Score": 88
+}
+
+
+### Students
+# @name Students_PATCH
+PATCH {{server}}/odata/v4/events/Students/6157708
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "StudentID": 6157708,
+  "Name": "Name-6157708",
+  "Course": "Course-6157708",
+  "Score": 95
+}
+
+
+### Students
+# @name Students_DELETE
+DELETE {{server}}/odata/v4/events/Students/6157708
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}

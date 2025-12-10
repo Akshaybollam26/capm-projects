@@ -1,0 +1,44 @@
+@server=http://localhost:4004
+@username=alice
+@password=
+
+
+### Products1
+# @name Products1_GET
+GET {{server}}/odata/v4/prod-service1/Products1
+Authorization: Basic {{username}}:{{password}}
+
+
+### Products1
+# @name Products1_POST
+POST {{server}}/odata/v4/prod-service1/Products1
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": 8427410,
+  "Name": "Name-8427409",
+  "price": 547859.28,
+  "qty": 37
+}
+
+
+### Products1
+# @name Products1_PATCH
+PATCH {{server}}/odata/v4/prod-service1/Products1/8427409
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": 8427410,
+  "Name": "Name-8427410",
+  "price": 547859.28,
+  "qty": 38
+}
+
+
+### Products1
+# @name Products1_DELETE
+DELETE {{server}}/odata/v4/prod-service1/Products1/8427409
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
